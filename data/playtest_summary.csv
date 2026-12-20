@@ -1,0 +1,4 @@
+hero,matches,wins,losses,avg_duration_seconds,avg_team_kills,avg_enemy_kills,avg_player_kills,avg_player_deaths
+Warrior,5,4,1,757,41,37,14,5
+Mage,5,5,0,655,40,32,15,4
+Ranger,5,4,1,783,46,40,14,6
